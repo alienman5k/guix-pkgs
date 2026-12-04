@@ -169,7 +169,7 @@
               (file-name (git-file-name name version))
               (sha256
                (base32
-                "0h7y3szk0jrw80l5ib0nninzmqxypfkjjmd51hsn1y0cg2k9py0y"))))))
+                "0la6mqk655224dqmkf76ww0f429dr9nhq36s5z7by2lppb8q8x7q"))))))
 
 ;; Neovim latest version
 (define-public nvim-nightly
